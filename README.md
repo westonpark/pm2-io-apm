@@ -11,7 +11,7 @@
 
 ## Prodman
 
-This fork of `@pm2/io` reports to a [prodman](https://github.com/westonpark/prodman) server.
+This fork of `@pm2/io` reports to a [prodman](https://github.com/aidra-io/prodman) server.
 
 > **Recommended instead: [`@aidra/pmx-io`](https://www.npmjs.com/package/@aidra/pmx-io)**, pmx's
 > instrumentation library. It has the same API and environment variables, works standalone, under
